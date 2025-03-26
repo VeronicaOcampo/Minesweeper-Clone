@@ -30,3 +30,9 @@
 *.exe
 *.out
 *.app
+
+#ignore CMake stuff
+cmake-build-debug/
+cmake-build-release/
+*.ninja
+*.ninja_log
