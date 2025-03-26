@@ -1,5 +1,0 @@
-C:/Users/veron/CLionProjects/Project 3/cmake-build-debug/CMakeFiles/HelloSFML.dir
-C:/Users/veron/CLionProjects/Project 3/cmake-build-debug/CMakeFiles/package.dir
-C:/Users/veron/CLionProjects/Project 3/cmake-build-debug/CMakeFiles/package_source.dir
-C:/Users/veron/CLionProjects/Project 3/cmake-build-debug/CMakeFiles/edit_cache.dir
-C:/Users/veron/CLionProjects/Project 3/cmake-build-debug/CMakeFiles/rebuild_cache.dir
